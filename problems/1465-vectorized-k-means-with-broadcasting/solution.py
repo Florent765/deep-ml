@@ -46,7 +46,7 @@ def kmeans(X, C0, max_iter=100, tol=1e-6):
         if shift < tol:
             break
     
-    return C, labels, n_iter
+    return C, assign_clusters(X, C), n_iter
 
 
 def inertia(X, C, labels):
