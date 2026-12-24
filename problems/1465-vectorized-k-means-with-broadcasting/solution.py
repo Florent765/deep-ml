@@ -23,7 +23,7 @@ def update_centroids(X, labels, C):
     sums = np.zeros_like(C)
     np.add.at(sums, labels, X)
 
-    counts = np.bincount(labels)
+    counts = np.bincount(labels, minlength=len(C))
     new_C = np.where(
         counts[:, None] > 0,
         sums / np.maximum(counts[:, None], 1.0),
@@ -40,7 +40,7 @@ def kmeans(X, C0, max_iter=100, tol=1e-6):
     for _ in range(max_iter):
         labels = assign_clusters(X, C)
         new_C = update_centroids(X, labels, C)
-        shift = np.linalg.norm(new_C - C)
+        shift = np.linalg.norm(new_C - C, axis=1).max()
         C = new_C
         n_iter += 1
         if shift < tol:
