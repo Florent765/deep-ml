@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:20:37.072Z",
+  "generated_at": "2026-12-24T01:17:40.099Z",
   "items": {
     "problem:94": {
       "kind": "problem",
@@ -195,6 +195,19 @@
       "last_pushed_at": "2026-12-24T00:20:36.478Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:1465": {
+      "kind": "problem",
+      "id": "1465",
+      "title": "Vectorized K-Means with Broadcasting",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1465",
+      "path": "problems/1465-vectorized-k-means-with-broadcasting",
+      "first_solved_at": "2026-12-24T01:17:29.355Z",
+      "last_pushed_at": "2026-12-24T01:17:29.355Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }
