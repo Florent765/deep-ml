@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:11:56.439Z",
+  "generated_at": "2026-12-29T01:06:03.756Z",
   "items": {
     "problem:94": {
       "kind": "problem",
@@ -247,6 +247,19 @@
       "last_pushed_at": "2026-12-29T00:11:55.912Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:1633": {
+      "kind": "problem",
+      "id": "1633",
+      "title": "Vision Encoder Load Balancer by Patch Count",
+      "difficulty": "easy",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/1633",
+      "path": "problems/1633-vision-encoder-load-balancer-by-patch-count",
+      "first_solved_at": "2026-12-29T01:06:03.351Z",
+      "last_pushed_at": "2026-12-29T01:06:03.351Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
